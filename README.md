@@ -1,3 +1,10 @@
+<!-- archive-repo:deprecation-notice:start -->
+> [!WARNING]
+> **Deprecated**
+>
+> I discontinued SigmaEvolve after autoresearch agent loops worked well enough that I stopped exploring this approach to evolutionary model training.
+<!-- archive-repo:deprecation-notice:end -->
+
 <p align="center">
   <img src="./logo.png" alt="SigmaEvolve" width="260" />
   <br />
