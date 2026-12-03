@@ -19,7 +19,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: tsilva/.github/.github/actions/setup-python-uv@43e720145c935a75996a8f8cc8d5efb8dce3fe1f
+      - uses: tsilva/.github/.github/actions/setup-python-uv@2fc91612eae1f77f0407bf815e0326ed769da7fc
         with:
           python-version: "3.14"
           uv-python: "true"
